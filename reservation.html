@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ご予約 | Reed&amp;Root</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="reservation-page">
+    <header class="reservation-header">
+        <div class="header-inner">
+            <a class="reservation-logo brand-mark" href="index.html"><span class="brand-initial">R</span>eed&amp;<span class="brand-initial">R</span>oot</a>
+            <a class="reservation-back" href="index.html">トップページへ戻る</a>
+        </div>
+    </header>
+
+    <main class="reservation-main">
+        <p class="reservation-eyebrow">RESERVATION</p>
+        <h1>ご予約フォーム</h1>
+        <p class="reservation-intro">ご希望の日時と人数を入力してください。<br>このページはデモのため、実際の予約は送信されません。</p>
+
+        <form class="reservation-form" id="reservation-form">
+            <div class="reservation-fields">
+                <div class="reservation-field">
+                    <label for="guest-name">お名前 <span>必須</span></label>
+                    <input id="guest-name" name="name" type="text" autocomplete="name" required>
+                </div>
+                <div class="reservation-field">
+                    <label for="guest-phone">電話番号 <span>必須</span></label>
+                    <input id="guest-phone" name="phone" type="tel" autocomplete="tel" required>
+                </div>
+                <div class="reservation-field">
+                    <label for="reservation-date">ご来店日 <span>必須</span></label>
+                    <input id="reservation-date" name="date" type="date" required>
+                </div>
+                <div class="reservation-field">
+                    <label for="reservation-time">ご来店時間 <span>必須</span></label>
+                    <input id="reservation-time" name="time" type="time" required>
+                </div>
+                <div class="reservation-field">
+                    <label for="guest-count">ご利用人数 <span>必須</span></label>
+                    <select id="guest-count" name="guests" required>
+                        <option value="" selected disabled>選択してください</option>
+                        <option value="1">1名</option>
+                        <option value="2">2名</option>
+                        <option value="3">3名</option>
+                        <option value="4">4名</option>
+                        <option value="5">5名</option>
+                        <option value="6">6名</option>
+                        <option value="7">7名</option>
+                        <option value="8">8名</option>
+                    </select>
+                </div>
+                <div class="reservation-field reservation-field-wide">
+                    <label for="reservation-request">ご要望など</label>
+                    <textarea id="reservation-request" name="request" rows="4"></textarea>
+                </div>
+            </div>
+
+            <button class="reservation-submit" type="submit">入力内容を確認</button>
+            <p class="reservation-message" id="reservation-message" role="status" tabindex="-1" hidden>
+                入力内容を確認しました。デモのため、実際の予約は完了していません。
+            </p>
+        </form>
+    </main>
+
+    <script src="js/reservation.js" defer></script>
+</body>
+</html>
